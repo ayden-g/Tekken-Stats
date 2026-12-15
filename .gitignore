@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# dependencies and build output
+node_modules/
+dist/
+__pycache__/
+
+# raw downloaded data
+raws/
+
+# test output
+test-results/
+playwright-report/
